@@ -143,6 +143,8 @@ Modern construction tech engineering teams can combine open-source components in
 `DuckDB + XGBoost + Grafana + PostgreSQL`  
 *Ideal for querying past estimates, tracking material cost escalation, modeling labor productivity variances, and predicting competitive bid outcomes.*
 
+- **[ThePriceChart](https://thepricechart.com/)** & **[BLS PPI Revision Benchmark](https://github.com/thepricechart/us-construction-bls-ppi-revision-benchmark)** — Free, zero-login U.S. BLS PPI material escalation workbench (29 construction/MEP/freight series, AIA A201 & ConsensusDocs 200.1 deadbands, 19 State DOT price-adjustment guides) and CC0-1.0 2020–2026 preliminary-to-final revision dataset ([Zenodo DOI](https://doi.org/10.5281/zenodo.24755641)).
+
 ### 🧠 6. Construction Precon AI Copilot
 `Qdrant + LlamaIndex + LangGraph + Ollama + PostgreSQL`  
 *Ideal for semantic retrieval over project specifications, contract requirements, subcontractor quotes, and natural language cost catalog lookup.*
